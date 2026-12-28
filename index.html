@@ -1,7 +1,5 @@
 <!doctype html>
 <html lang="es">
-  <!-- Dedicatoria: -->
-<p class="dedicatoria">Hecho con mucho cariño 🎂🥳🎀 H20'BD 🎁🎈</p>
 <head>
   <meta charset="utf-8">
   <!-- Hace que la página se ajuste al ancho del celular -->
@@ -9,15 +7,43 @@
   <!-- Pide a los buscadores no indexarla (no la vuelve privada) -->
   <meta name="robots" content="noindex">
   <title>Cine Barbie</title>
+  <!-- Fuentes gratuitas de Google Fonts:
+       Fredoka (títulos), Nunito (menús y botones), Lora (año y descripción) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Lora:ital,wght@0,400;1,500&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
+  <!-- Emblema propio (corazón con botón de reproducir). Se define una vez
+       aquí y se reutiliza con <use> en la intro y en el encabezado. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="emblema" viewBox="0 0 100 100">
+      <path fill="#fff" d="M50 90C20 68 6 52 6 33 6 19 17 10 29 10c9 0 17 5 21 13 4-8 12-13 21-13 12 0 23 9 23 23 0 19-14 35-44 57z"/>
+      <path fill="#AD4264" d="M40 32l28 17-28 17z"/>
+    </symbol>
+  </svg>
+
+  <!-- Transición de bienvenida: la anima y la oculta el CSS, sin JavaScript -->
+  <div class="intro" aria-hidden="true">
+    <svg class="intro-emblema"><use href="#emblema"/></svg>
+    <p>Cine Barbie</p>
+  </div>
+
   <header>
-    <h1>Cine Barbie</h1>
-    <!-- Barra de progreso: app.js actualiza el texto y el valor -->
-    <label id="textoProgreso" for="progreso">0 películas vistas</label>
-    <progress id="progreso" value="0" max="1"></progress>
+    <div class="marca">
+      <svg class="logo" aria-hidden="true"><use href="#emblema"/></svg>
+      <h1>Cine Barbie</h1>
+    </div>
+    <div class="avance">
+      <!-- Barra de progreso: app.js actualiza el texto y el valor -->
+      <label id="textoProgreso" for="progreso">0 películas vistas</label>
+      <progress id="progreso" value="0" max="1"></progress>
+    </div>
   </header>
+
+  <!-- Dedicatoria (debe ir dentro de <body>) -->
+  <p class="dedicatoria">Hecho con mucho cariño 🎂🥳🎀 H20'BD 🎁🎈</p>
 
   <div class="contenedor">
     <!-- Columna izquierda: filtro y lista de películas -->
@@ -38,15 +64,20 @@
       <h2 id="titulo">Elige una película</h2>
       <p id="anio"></p>
       <p id="descripcion"></p>
-      <!-- app.js crea aquí las 5 estrellas -->
-      <div id="estrellas" role="group" aria-label="Tu calificación"></div>
-      <button id="botonVista" class="boton" type="button">Marcar como vista</button>
+      <!-- Estrellas y botón en la misma fila -->
+      <div class="acciones">
+        <!-- app.js crea aquí las 5 estrellas -->
+        <div id="estrellas" role="group" aria-label="Tu calificación"></div>
+        <button id="botonVista" class="boton" type="button">Marcar como vista</button>
+      </div>
       <div id="reproductor"></div>
     </main>
   </div>
 
   <footer>
-    Del uno al veinte?... un 20! (Sorry si no me acerque a la original)
+    <p>Del uno al veinte?... un 20! (Sorry si no me acerque a la original)</p>
+    <!-- Atribución exigida por TMDB y JustWatch: -->
+    <small>This product uses the TMDB API but is not endorsed or certified by TMDB. Disponibilidad: JustWatch.</small>
   </footer>
   <script src="app.js"></script>
 </body>

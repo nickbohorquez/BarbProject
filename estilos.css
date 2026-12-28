@@ -1,56 +1,96 @@
-/* Variables: cambiar el color aquí lo cambia en toda la página */
+/* ===== 1. Variables: cambia un color aquí y cambia en toda la página ===== */
 :root {
-  --rosa: #AD4264;
-  --rosa-claro: #FBEFF3;
-  --texto: #2B1B21;
+  --rosa: #AD4264;          /* color principal de los botones y textos sobre blanco */
+  --fondo: #B14869;         /* fondo general, casi igual al principal */
+  --rosa-profundo: #8F3353; /* encabezado, columna y pie */
+  --rosa-claro: #FBEFF3;    /* detalles claros */
+  --dorado: #FFE08A;        /* estrellas */
 }
-/* El ancho declarado incluye bordes y relleno */
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; color: var(--texto); background: #fff; }
 
-/* Encabezado y pie: texto blanco sobre rosa (buen contraste) */
-header, footer { background: var(--rosa); color: #fff; padding: 12px 20px; }
-header h1 { margin: 0 0 6px; }
-footer { font-size: .8rem; }
+/* La página ocupa al menos toda la pantalla; el pie queda siempre abajo */
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  font-family: "Nunito", system-ui, sans-serif; color: #fff; background: var(--fondo); }
 
-/* Barra de progreso: fondo translúcido y relleno blanco.
-   Cada motor de navegador usa sus propios selectores. */
+h1, h2, .intro p { font-family: "Fredoka", system-ui, sans-serif; }
+
+/* ===== 2. Encabezado: marca a la izquierda, progreso a la derecha ===== */
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px 32px; padding: 14px 24px; background: var(--rosa-profundo); }
+.marca { display: flex; align-items: center; gap: 12px; }
+.logo { width: 44px; height: 44px; }
+h1 { margin: 0; font-size: 1.9rem; }
+.avance { flex: 1; max-width: 360px; min-width: 200px; font-size: .9rem; }
+
+/* Barra de progreso (cada navegador usa sus propios selectores) */
 progress { display: block; width: 100%; height: 10px; margin-top: 4px; border: 0;
-  border-radius: 5px; overflow: hidden; appearance: none; background: rgba(255,255,255,.35); }
-progress::-webkit-progress-bar { background: rgba(255,255,255,.35); }
+  border-radius: 5px; overflow: hidden; appearance: none; background: rgba(255,255,255,.3); }
+progress::-webkit-progress-bar { background: rgba(255,255,255,.3); }
 progress::-webkit-progress-value { background: #fff; }
 progress::-moz-progress-bar { background: #fff; }
 
-/* Dos columnas: la izquierda fija, la derecha ocupa el resto */
-.contenedor { display: grid; grid-template-columns: 260px 1fr; min-height: 80vh; }
-nav { background: var(--rosa-claro); border-right: 3px solid var(--rosa); }
-.filtro { display: block; padding: 12px 12px 0; font-size: .9rem; }
-.filtro select { width: 100%; margin-top: 4px; padding: 4px; }
+.dedicatoria { margin: 0; padding: 10px; text-align: center; font-family: "Lora", serif;
+  font-style: italic; background: var(--rosa-claro); color: var(--rosa); }
+
+/* ===== 3. Dos columnas ===== */
+.contenedor { flex: 1; display: grid; grid-template-columns: 290px minmax(0, 1fr); }
+nav { background: var(--rosa-profundo); border-top: 1px solid rgba(255,255,255,.15); }
+.filtro { display: block; padding: 14px 14px 4px; font-size: .9rem; }
+.filtro select { width: 100%; margin-top: 4px; padding: 7px; border: 0; border-radius: 8px;
+  font: inherit; color: var(--rosa); background: #fff; }
 #lista { list-style: none; margin: 0; padding: 8px; }
-#lista a { display: block; padding: 8px 10px; color: var(--rosa); text-decoration: none; border-radius: 6px; }
-#lista a:hover, #lista a:focus { text-decoration: underline; }
-/* Película seleccionada */
-#lista a[aria-current="true"] { background: var(--rosa); color: #fff; }
+#lista li { margin-bottom: 4px; padding: 0 4px; }
+#lista a { display: block; padding: 9px 12px; color: #fff; text-decoration: none;
+  border-radius: 8px; line-height: 1.3; }
+#lista a:hover, #lista a:focus-visible { background: rgba(255,255,255,.15); }
+/* Película seleccionada: invertida (fondo blanco, texto rosa) */
+#lista a[aria-current="true"] { background: #fff; color: var(--rosa); font-weight: 700; }
 
-main { padding: 24px; max-width: 900px; }
-h2 { color: var(--rosa); }
+/* ===== 4. Panel de la película, centrado ===== */
+main { width: 100%; max-width: 860px; margin: 0 auto; padding: 32px 24px; }
+h2 { margin: 0; font-size: 2.1rem; line-height: 1.15; }
 
-/* Estrellas: botones sin borde que se ven como símbolos */
-#estrellas { margin-bottom: 8px; }
+/* Año y descripción usan otra fuente: Lora */
+#anio, #descripcion { font-family: "Lora", Georgia, serif; }
+#anio { margin: 6px 0 14px; font-style: italic; font-size: 1.1rem; }
+#descripcion { margin: 0 0 18px; font-size: 1.05rem; line-height: 1.7; }
+
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 #estrellas button { background: none; border: 0; padding: 0 3px; font-size: 2rem;
-  color: var(--rosa); cursor: pointer; }
+  color: var(--dorado); cursor: pointer; transition: transform .15s; }
+#estrellas button:hover { transform: scale(1.2); }
 
-/* El video conserva la proporción 16:9 en cualquier pantalla */
-iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; margin-top: 12px; }
-.boton { display: inline-block; margin-top: 12px; padding: 10px 16px; border: 0; font: inherit;
-  background: var(--rosa); color: #fff; border-radius: 6px; text-decoration: none; cursor: pointer; }
+.boton { display: inline-block; padding: 10px 18px; border: 0; border-radius: 999px;
+  font: inherit; font-weight: 700; background: #fff; color: var(--rosa);
+  text-decoration: none; cursor: pointer; }
+#reproductor .boton { margin-top: 16px; }
+iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-top: 20px;
+  border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
 
-/* Celular: una sola columna, con la lista arriba y desplazable */
+footer { padding: 14px 20px; text-align: center; background: var(--rosa-profundo); }
+footer p { margin: 0 0 6px; }
+footer small { opacity: .85; }
+
+/* ===== 5. Transición de bienvenida ===== */
+.intro { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; background: var(--rosa);
+  /* Espera 2s y luego se desvanece; "forwards" mantiene el estado final */
+  animation: salir .8s ease 2s forwards; }
+.intro-emblema { width: 130px; height: 130px; animation: latido 1s ease-in-out 2; }
+.intro p { font-size: 2.4rem; margin: 16px 0 0; animation: subir 1s ease both; }
+
+@keyframes latido { 50% { transform: scale(1.18); } }
+@keyframes subir { from { opacity: 0; transform: translateY(20px); } }
+/* visibility: hidden evita que la capa invisible tape los clics */
+@keyframes salir { to { opacity: 0; visibility: hidden; transform: scale(1.15); } }
+
+/* Si la persona pidió menos movimiento en su sistema, no hay intro */
+@media (prefers-reduced-motion: reduce) { .intro { display: none; } }
+
+/* ===== 6. Celular: una columna ===== */
 @media (max-width: 700px) {
-  .contenedor { grid-template-columns: 1fr; }
-  nav { max-height: 35vh; overflow-y: auto; border-right: 0; border-bottom: 3px solid var(--rosa); }
+  .contenedor { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  nav { max-height: 34vh; overflow-y: auto; border-bottom: 3px solid #fff; }
+  main { padding: 22px 16px; }
+  h2 { font-size: 1.6rem; }
 }
-
-/* Franja suave para la dedicatoria, centrada bajo el encabezado */
-.dedicatoria { margin: 0; padding: 10px; text-align: center;
-  background: var(--rosa-claro); color: var(--rosa); font-style: italic; }
