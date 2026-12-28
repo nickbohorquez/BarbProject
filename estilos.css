@@ -50,3 +50,7 @@ iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; margi
   .contenedor { grid-template-columns: 1fr; }
   nav { max-height: 35vh; overflow-y: auto; border-right: 0; border-bottom: 3px solid var(--rosa); }
 }
+
+/* Franja suave para la dedicatoria, centrada bajo el encabezado */
+.dedicatoria { margin: 0; padding: 10px; text-align: center;
+  background: var(--rosa-claro); color: var(--rosa); font-style: italic; }
