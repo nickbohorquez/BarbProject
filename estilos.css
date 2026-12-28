@@ -84,8 +84,9 @@ footer small { opacity: .85; }
 /* visibility: hidden evita que la capa invisible tape los clics */
 @keyframes salir { to { opacity: 0; visibility: hidden; transform: scale(1.15); } }
 
-/* Si la persona pidió menos movimiento en su sistema, no hay intro */
-@media (prefers-reduced-motion: reduce) { .intro { display: none; } }
+/* Si la persona pidió menos movimiento en su sistema, solo se desvanece */
+@media (prefers-reduced-motion: reduce) { .intro { animation: apagar .8s ease 2s forwards; } .intro-emblema, .intro p {animation: none; } }
+@keyframes apagar { to { opacity: 0; visibility: hidden; } }
 
 /* ===== 6. Celular: una columna ===== */
 @media (max-width: 700px) {
