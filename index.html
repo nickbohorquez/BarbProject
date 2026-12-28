@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <!-- Hace que la página se ajuste al ancho del celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Pide a los buscadores no indexarla (no la vuelve privada) -->
+  <meta name="robots" content="noindex">
+  <title>Cine Barbie</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Cine Barbie</h1>
+    <!-- Barra de progreso: app.js actualiza el texto y el valor -->
+    <label id="textoProgreso" for="progreso">0 películas vistas</label>
+    <progress id="progreso" value="0" max="1"></progress>
+  </header>
+
+  <div class="contenedor">
+    <!-- Columna izquierda: filtro y lista de películas -->
+    <nav aria-label="Películas">
+      <label class="filtro">Mostrar
+        <select id="filtro">
+          <option value="0">Todas</option>
+          <option value="3">3 estrellas o más</option>
+          <option value="4">4 estrellas o más</option>
+          <option value="5">Solo 5 estrellas</option>
+        </select>
+      </label>
+      <ul id="lista"></ul>
+    </nav>
+
+    <!-- Panel derecho: la película elegida -->
+    <main>
+      <h2 id="titulo">Elige una película</h2>
+      <p id="anio"></p>
+      <p id="descripcion"></p>
+      <!-- app.js crea aquí las 5 estrellas -->
+      <div id="estrellas" role="group" aria-label="Tu calificación"></div>
+      <button id="botonVista" class="boton" type="button">Marcar como vista</button>
+      <div id="reproductor"></div>
+    </main>
+  </div>
+
+  <footer>
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+    Disponibilidad: JustWatch.
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
