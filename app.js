@@ -38,10 +38,13 @@ function guardar() {
 }
 
 // --- 3. Utilidades -------------------------------------------
-// Acepta el ID solo o el enlace completo de YouTube y devuelve el ID
+// Acepta el ID solo o el enlace normal de YouTube (watch, youtu.be, embed)
 function idDeYoutube(texto) {
-  const coincidencia = texto.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/);
-  return coincidencia ? coincidencia[1] : texto.trim();
+  if (!texto) return "";
+  const limpio = String(texto).trim();
+  const coincidencia = limpio.match(/(?:v=|youtu\.be\/|embed\/)([\w-]{11})/);
+  if (coincidencia) return coincidencia[1];
+  return /^[\w-]{11}$/.test(limpio) ? limpio : "";
 }
 
 // --- 4. Dibujar la interfaz ----------------------------------

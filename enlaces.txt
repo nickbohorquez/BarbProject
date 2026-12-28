@@ -1,0 +1,25 @@
+# Formato: id=URL_DE_YOUTUBE
+
+# Deja vacío después del = si la película no tiene video oficial disponible.
+
+
+
+cascanueces=https://www.youtube.com/watch?v=yoD6UDgp2jI
+
+rapunzel=
+
+lago-cisnes=
+
+princesa-plebeya=
+
+fairytopia=
+
+pegaso=https://www.youtube.com/watch?v=pXTln_Ivp5w
+
+mermaidia=
+
+princesas-bailarinas=https://www.youtube.com/watch?v=VwgkYcExqw8
+
+escuela-princesas=https://www.youtube.com/watch?v=4_8cYTt7D-4
+
+aventura-perritos=https://www.youtube.com/watch?v=uJNe-e6-nHE
