@@ -1,0 +1,52 @@
+/* Variables: cambiar el color aquí lo cambia en toda la página */
+:root {
+  --rosa: #AD4264;
+  --rosa-claro: #FBEFF3;
+  --texto: #2B1B21;
+}
+/* El ancho declarado incluye bordes y relleno */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: var(--texto); background: #fff; }
+
+/* Encabezado y pie: texto blanco sobre rosa (buen contraste) */
+header, footer { background: var(--rosa); color: #fff; padding: 12px 20px; }
+header h1 { margin: 0 0 6px; }
+footer { font-size: .8rem; }
+
+/* Barra de progreso: fondo translúcido y relleno blanco.
+   Cada motor de navegador usa sus propios selectores. */
+progress { display: block; width: 100%; height: 10px; margin-top: 4px; border: 0;
+  border-radius: 5px; overflow: hidden; appearance: none; background: rgba(255,255,255,.35); }
+progress::-webkit-progress-bar { background: rgba(255,255,255,.35); }
+progress::-webkit-progress-value { background: #fff; }
+progress::-moz-progress-bar { background: #fff; }
+
+/* Dos columnas: la izquierda fija, la derecha ocupa el resto */
+.contenedor { display: grid; grid-template-columns: 260px 1fr; min-height: 80vh; }
+nav { background: var(--rosa-claro); border-right: 3px solid var(--rosa); }
+.filtro { display: block; padding: 12px 12px 0; font-size: .9rem; }
+.filtro select { width: 100%; margin-top: 4px; padding: 4px; }
+#lista { list-style: none; margin: 0; padding: 8px; }
+#lista a { display: block; padding: 8px 10px; color: var(--rosa); text-decoration: none; border-radius: 6px; }
+#lista a:hover, #lista a:focus { text-decoration: underline; }
+/* Película seleccionada */
+#lista a[aria-current="true"] { background: var(--rosa); color: #fff; }
+
+main { padding: 24px; max-width: 900px; }
+h2 { color: var(--rosa); }
+
+/* Estrellas: botones sin borde que se ven como símbolos */
+#estrellas { margin-bottom: 8px; }
+#estrellas button { background: none; border: 0; padding: 0 3px; font-size: 2rem;
+  color: var(--rosa); cursor: pointer; }
+
+/* El video conserva la proporción 16:9 en cualquier pantalla */
+iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; margin-top: 12px; }
+.boton { display: inline-block; margin-top: 12px; padding: 10px 16px; border: 0; font: inherit;
+  background: var(--rosa); color: #fff; border-radius: 6px; text-decoration: none; cursor: pointer; }
+
+/* Celular: una sola columna, con la lista arriba y desplazable */
+@media (max-width: 700px) {
+  .contenedor { grid-template-columns: 1fr; }
+  nav { max-height: 35vh; overflow-y: auto; border-right: 0; border-bottom: 3px solid var(--rosa); }
+}
