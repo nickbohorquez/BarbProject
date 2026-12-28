@@ -1,10 +1,92 @@
 [
-  {"id": "cascanueces", "titulo": "Barbie en el Cascanueces", "busqueda": "Barbie in the Nutcracker", "anio": 2001, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "rapunzel", "titulo": "Barbie como Rapunzel", "busqueda": "Barbie as Rapunzel", "anio": 2002, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "lago-cisnes", "titulo": "Barbie en El lago de los cisnes", "busqueda": "Barbie of Swan Lake", "anio": 2003, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "princesa-plebeya", "titulo": "Barbie en La princesa y la plebeya", "busqueda": "Barbie as the Princess and the Pauper", "anio": 2004, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "fairytopia", "titulo": "Barbie Fairytopia", "busqueda": "Barbie: Fairytopia", "anio": 2005, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "pegaso", "titulo": "Barbie y la magia de Pegaso", "busqueda": "Barbie and the Magic of Pegasus", "anio": 2005, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "mermaidia", "titulo": "Barbie Fairytopia: Mermaidia", "busqueda": "Barbie Fairytopia: Mermaidia", "anio": 2006, "descripcion": "", "youtube": "", "enlace": ""},
-  {"id": "princesas-bailarinas", "titulo": "Barbie en Las 12 princesas bailarinas", "busqueda": "Barbie in the 12 Dancing Princesses", "anio": 2006, "descripcion": "", "youtube": "", "enlace": ""}
+  {
+    "id": "cascanueces",
+    "titulo": "Barbie en el Cascanueces",
+    "busqueda": "Barbie in the Nutcracker",
+    "anio": 2001,
+    "descripcion": "Barbie y su hermana Kelly practican difíciles pasos de ballet para una importante presentación; sin embargo cuando la pequeña siente que no puede ejecutar correctamente los pasos de baile y quiere darse por vencida, Barbie le cuenta a Kelly una historia llena de la magia de la Navidad.",
+    "youtube": "https://www.youtube.com/watch?v=yoD6UDgp2jI",
+    "enlace": "https://www.themoviedb.org/movie/15167-barbie-in-the-nutcracker/watch?locale=CO"
+  },
+  {
+    "id": "rapunzel",
+    "titulo": "Barbie como Rapunzel",
+    "busqueda": "Barbie as Rapunzel",
+    "anio": 2002,
+    "descripcion": "Hace mucho, mucho tiempo, en una época de magia y dragones, vivía una niña llamada Rapunzel que tenía el cabello más bonito y radiante que jamás nadie en el mundo hubiera visto antes...",
+    "youtube": "",
+    "enlace": "https://www.themoviedb.org/movie/15015-barbie-as-rapunzel/watch?locale=CO"
+  },
+  {
+    "id": "lago-cisnes",
+    "titulo": "Barbie en El lago de los cisnes",
+    "busqueda": "Barbie of Swan Lake",
+    "anio": 2003,
+    "descripcion": "Barbie cobra vida en esta su tercera aventura, basada en el famoso cuento de hadas y que cuenta con la música de Tchaikovsky.",
+    "youtube": "",
+    "enlace": "https://www.themoviedb.org/movie/15016-barbie-of-swan-lake/watch?locale=CO"
+  },
+  {
+    "id": "princesa-plebeya",
+    "titulo": "Barbie en La princesa y la plebeya",
+    "busqueda": "Barbie as the Princess and the Pauper",
+    "anio": 2004,
+    "descripcion": "La mítica muñeca Barbie cobra vida en esta moderna versión del cuento de Mark Twain \"El Príncipe y el Mendigo\" sobre un error de identidad y el poder de la amistad. Con la voz de Gisela como Barbie cantando siete temas originales llega la primera película musical de Barbie interpretando además un doble papel.",
+    "youtube": "",
+    "enlace": "https://www.themoviedb.org/movie/15165-barbie-as-the-princess-the-pauper/watch?locale=CO"
+  },
+  {
+    "id": "fairytopia",
+    "titulo": "Barbie Fairytopia",
+    "busqueda": "Barbie: Fairytopia",
+    "anio": 2005,
+    "descripcion": "Elina es una hermosa hada de las flores que descubre que su hogar sufre una terrible enfermedad que está matando a todas los flores y haciendo que las hadas sean incapaces de volar.",
+    "youtube": "",
+    "enlace": "https://www.themoviedb.org/movie/13284-barbie-fairytopia/watch?locale=CO"
+  },
+  {
+    "id": "pegaso",
+    "titulo": "Barbie y la magia de Pegaso",
+    "busqueda": "Barbie and the Magic of Pegasus",
+    "anio": 2005,
+    "descripcion": "Barbie aprende a volar en su primer cuento de hadas y princesas con argumento original. La princesa Annika (Barbie) emprende una fabulosa aventura al trabar amistad con Brietta, un espléndido caballo alado que la lleva al hermosísimo Reino de las Nubes. Annika tiene solo 3 días para romper el conjuro de Wenlock, un brujo malvado que ha convertido en piedra a su familia. En su empeño por derrotar a Wenlok, Annika conoce a nuevos amigos y juntos viajan a bosques prohibidos, patinan en cavernas heladas y vuelan sobre las nubes intentando construir una varita mágica de luz.",
+    "youtube": "https://www.youtube.com/watch?v=pXTln_Ivp5w",
+    "enlace": "https://www.themoviedb.org/movie/15906-barbie-and-the-magic-of-pegasus/watch?locale=CO"
+  },
+  {
+    "id": "mermaidia",
+    "titulo": "Barbie Fairytopia: Mermaidia",
+    "busqueda": "Barbie Fairytopia: Mermaidia",
+    "anio": 2006,
+    "descripcion": "En esta nueva aventura de Fairytopia, Elina (interpretada por Barbie) viaja a Mermaidia para salvar a Nalu, príncipe de las sirenas. Nalu ha sido secuestrado por la bruja Laverna, que planea utilizarle para convertirse en la más poderosa hada de Fairytopia. Elina deberá detenerla, pero no podrá hacerlo sola. Necesitará la ayuda de Nori, una sirena que no confía en los forasteros y no quiere saber nada de ella. Lograr la confianza de Nori no será fácil, pero lo más difícil está por llegar. Salvar a Nalu requerirá el mayor sacrificio de su vida: perder sus alas. ¿Conseguirá lograrlo o Fairyopia caerá en las manos de Laverna para siempre?.",
+    "youtube": "",
+    "enlace": "https://www.themoviedb.org/movie/13285-barbie-fairytopia-mermaidia/watch?locale=CO"
+  },
+  {
+    "id": "princesas-bailarinas",
+    "titulo": "Barbie en Las 12 princesas bailarinas",
+    "busqueda": "Barbie in the 12 Dancing Princesses",
+    "anio": 2006,
+    "descripcion": "Barbie, en el papel de bella Princesa Genevieve, y a sus 11 hermanas y princesas bailarinas y descubren la entrada secreta a un mundo mágico.",
+    "youtube": "https://www.youtube.com/watch?v=VwgkYcExqw8",
+    "enlace": "https://www.themoviedb.org/movie/13002-barbie-in-the-12-dancing-princesses/watch?locale=CO"
+  },
+  {
+    "id": "escuela-princesas",
+    "titulo": "Barbie: Escuela de Princesas",
+    "busqueda": "Barbie: Princess Charm School",
+    "anio": 2011,
+    "descripcion": "Barbie hace el papel de Bleer una chica normal que esta invitada a formar parte de una escuela muy prestigiada: la Escuela de princesas. Bleer tendrá que aprender a ser una princesa para poder graduarse. Con la ayuda de sus amigas y un poco de magia, Bleer aprenderá a que, una princesa no sólo tiene que ser hermosa, sino que tiene que tener: actitud, valor y mucha confianza! Y que la verdadera princesa se lleva en el corazón.",
+    "youtube": "https://www.youtube.com/watch?v=4_8cYTt7D-4",
+    "enlace": "https://www.themoviedb.org/movie/73456-barbie-princess-charm-school/watch?locale=CO"
+  },
+  {
+    "id": "aventura-perritos",
+    "titulo": "Barbie y sus hermanas en una aventura de perritos",
+    "busqueda": "Barbie & Her Sisters in the Great Puppy Adventure",
+    "anio": 2015,
+    "descripcion": "Barbie y sus hermanas, Skipper, Stacie y Chelsea, junto con sus adorables cachorros encuentran un misterioso mapa en el ático de su abuela cuando vuelven a su  pueblo natal de Willows.  Inicialmente piensan que se trata de un viejo tesoro perdido enterrado en alguna parte de la ciudad. Con sus amigos cachorros, las cuatro chicas se dan inicio a una aventura de busca del tesoro y en el camino descubren que el más grande tesoro es el amor y cariño que se tienen como hermanas.",
+    "youtube": "https://www.youtube.com/watch?v=uJNe-e6-nHE",
+    "enlace": "https://www.themoviedb.org/movie/361380-barbie-her-sisters-in-the-great-puppy-adventure/watch?locale=CO"
+  }
 ]
